@@ -47,7 +47,7 @@ transformer model trained on the IMDb dataset.
 |------|-------------|
 | `app.py` | Gradio web application |
 | `requirements.txt` | Python dependencies |
-| `NLP_Assignment3_DistilBERT_IMDb.ipynb` | Full training notebook |
+| `_DistilBERT_IMDb.ipynb` | Full training notebook |
 
 ## ▶️ Run Locally
 ```bash
